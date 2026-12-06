@@ -35,6 +35,8 @@ verification records for the work actually completed.
 
 ## Progress
 
+Baseline inspection observations are recorded in the [7 December evidence](evidence/2026-12-07/setup-baseline/README.md). No configuration changes or functional tests were performed. The ten-sprint implementation remains planned work.
+
 Build log lives in `deliverables/build-log.md` — every change with its date,
 reason, and the requirement it traces to.
 
@@ -43,14 +45,8 @@ reason, and the requirement it traces to.
 - [x] Org created and authenticated (`ironbark`, `00Dbm00000uRk89EAC`)
 - [x] Locale corrected to Australian — the org provisioned as US despite the
       signup form. `Country: Australia`, `DefaultLocaleSidKey: en_AU`
-- [ ] **Currency locale still USD.** Not settable through the API in a
-      single-currency org. Setup → Company Information → Edit → **Currency
-      Locale** → English (Australia) — AUD. Do this before seeding any
-      Opportunity data, or every amount is wrong and the forecasting work is
-      built on it.
-- [ ] Stock Salesforce sample data still present (13 Accounts). Purge before
-      seeding — see [SunRise sample-data purge script](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex) for the
-      pattern.
+- [x] **Currency locale observed as AUD, 6 December 2026.** Company Information in the supplied screenshot shows English (Australia) - AUD. This supersedes the earlier USD finding; the change date and actor were not established. See the [6-7 December baseline evidence](evidence/2026-12-07/setup-baseline/README.md).
+- [ ] Historical August finding: 13 Salesforce sample Accounts. Current count and any purge remain unverified. Assess the current data and obtain scoped deletion approval before any purge. The [historical SunRise purge pattern](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex) is a reference, not an executed Ironbark action.
 
 ---
 
