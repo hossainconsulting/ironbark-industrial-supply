@@ -46,7 +46,7 @@ reason, and the requirement it traces to.
 - [x] Locale corrected to Australian — the org provisioned as US despite the
       signup form. `Country: Australia`, `DefaultLocaleSidKey: en_AU`
 - [x] **Currency locale observed as AUD, 6 December 2026.** Company Information in the supplied screenshot shows English (Australia) - AUD. This supersedes the earlier USD finding; the change date and actor were not established. See the [6-7 December baseline evidence](evidence/2026-12-07/setup-baseline/README.md).
-- [ ] Historical August finding: 13 Salesforce sample Accounts. Current count and any purge remain unverified. Assess the current data and obtain scoped deletion approval before any purge. The [historical SunRise purge pattern](https://github.com/hossainconsulting/salesforce-sunrise-solar/blob/main/seed/00-purge-sample-data.apex) is a reference, not an executed Ironbark action.
+- [x] Historical August finding: 13 Salesforce sample Accounts. Rechecked 20 December 2026: 0 Accounts and 0 Opportunities, so no purge is needed. See the [20 December evidence](evidence/2026-12-20/org-readiness/README.md).
 
 ---
 
