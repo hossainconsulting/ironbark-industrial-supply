@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Proposal_Requires_Amount_And_Products</fullName>
+    <active>true</active>
+    <description>Requires Amount &gt; 0 and at least one Opportunity Product before Proposal &amp; Pricing or Approved / PO Pending.</description>
+    <errorConditionFormula>AND(
+    OR(
+        ISPICKVAL(StageName, "Proposal &amp; Pricing"),
+        ISPICKVAL(StageName, "Approved / PO Pending")
+    ),
+    OR(
+        ISBLANK(Amount),
+        Amount &lt;= 0,
+        NOT(HasOpportunityLineItem)
+    )
+)</errorConditionFormula>
+    <errorMessage>Add at least one Opportunity Product and an Amount greater than zero before moving to this stage.</errorMessage>
+</ValidationRule>
