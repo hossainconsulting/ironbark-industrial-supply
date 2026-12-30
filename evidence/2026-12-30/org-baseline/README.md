@@ -13,8 +13,13 @@ Date: 30/12/2026 (Australia/Sydney). Org alias: `ironbark` (Developer Edition). 
 
 ## Sprint 1 deliverable prepared
 - Design: [`deliverables/sprint-1-sales-process-design.md`](../../../deliverables/sprint-1-sales-process-design.md) — Opportunity Sales Processes & Record Types, aligned stages & exit criteria, 5-state territory model design, Collaborative Forecasting structure, and Agentforce for Sales readiness gates.
-- Metadata (`force-app/` + `sfdx-project.json`, API `67.0`): `OpportunityStage` standard value set, `Loss_Reason__c`, `Repeat Supply Process` / `Contract Tender Process`, `Repeat_Supply` / `Contract_Tender` record types, and 3 exit-criteria validation rules.
-- **XML-validated locally; not yet deployed to `ironbark`.** Enterprise Territory Management requires enabling ETM in Setup first before deploying territory models.
+- Metadata (`force-app/` + `sfdx-project.json`, API `67.0`): `OpportunityStage` standard value set (fixed `<forecastCategory>` enum from `Commit` to `Forecast`), `Loss_Reason__c`, `Repeat Supply Process` / `Contract Tender Process`, `Repeat_Supply` / `Contract_Tender` record types, and 3 exit-criteria validation rules.
+- **Deployed to `ironbark` (30/12/2026, `salesforce-dev`):**
+  - Initial dry-run (`0Afbm00000tljBiCAI`) failed 6/9 because Metadata API requires `<forecastCategory>Forecast</forecastCategory>` instead of `Commit`.
+  - Fixed in `853c30f`.
+  - Re-run dry-run (`0Afbm00000tlrnZCAQ`): **Succeeded (9/9 components)**.
+  - Live deploy (`0Afbm00000tlru1CAA`): **Succeeded (9/9 components)** — 8 Created, 1 Changed (`OpportunityStage`).
+  - Functional validation-rule tests and Enterprise Territory Management enablement/deployment remain pending.
 
 ## Privacy
 - No Org IDs, Setup URLs, usernames, tokens, real customer data or raw screenshots included.
