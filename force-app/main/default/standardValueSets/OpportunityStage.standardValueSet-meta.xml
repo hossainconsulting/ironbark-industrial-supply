@@ -123,7 +123,7 @@
         <default>false</default>
         <label>Commercial Review</label>
         <closed>false</closed>
-        <forecastCategory>Commit</forecastCategory>
+        <forecastCategory>Forecast</forecastCategory>
         <probability>85</probability>
         <won>false</won>
     </standardValue>
@@ -132,7 +132,7 @@
         <default>false</default>
         <label>Negotiation/Review</label>
         <closed>false</closed>
-        <forecastCategory>Commit</forecastCategory>
+        <forecastCategory>Forecast</forecastCategory>
         <probability>90</probability>
         <won>false</won>
     </standardValue>
@@ -141,7 +141,7 @@
         <default>false</default>
         <label>Ordered</label>
         <closed>false</closed>
-        <forecastCategory>Commit</forecastCategory>
+        <forecastCategory>Forecast</forecastCategory>
         <probability>90</probability>
         <won>false</won>
     </standardValue>
