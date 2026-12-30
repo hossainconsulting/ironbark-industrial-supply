@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Territory2 xmlns="http://soap.sforce.com/2006/04/metadata">
+    <accountAccessLevel>Edit</accountAccessLevel>
+    <caseAccessLevel>Read</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <description>New South Wales sales territory.</description>
+    <name>NSW</name>
+    <opportunityAccessLevel>Read</opportunityAccessLevel>
+    <parentTerritory>AU_National</parentTerritory>
+    <ruleAssociations>
+        <inherited>false</inherited>
+        <ruleName>NSW_Accounts</ruleName>
+    </ruleAssociations>
+    <territory2Type>State</territory2Type>
+</Territory2>
